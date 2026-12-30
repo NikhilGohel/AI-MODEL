@@ -1,0 +1,6 @@
+{
+  "name": "FormLift",
+  "description": "Reconstruct accurate, exportable 3D models with calibrated PBR materials from uploaded photos and video frames.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
